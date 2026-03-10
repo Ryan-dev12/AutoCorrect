@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+
+    <!-- Font imported from Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+
+    <link rel="stylesheet" href="styles.css">
+    <title>My First Web Page</title>
+</head>
+<body>
+    <div id="root">
+        <div class="container">
+            <div class="text-container">
+                <p class="header">Autocorrect</p>
+            </div>
+            <div>
+                <p class="subtext">What would you like to spell?</p>
+            </div>
+            
+            <div>
+                <form>
+                    <input class="text-box" type="text" placeholder="Type a word" \>
+                </form>
+            </div>
+
+            <div>
+                <p>Did you mean?</p>
+            </div>
+
+            <div class="correct-word-container">
+
+                <div class="correct-word" id="box1"></div>
+                <div class="correct-word" id="box2"></div>
+                <div class="correct-word" id="box3"></div>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
